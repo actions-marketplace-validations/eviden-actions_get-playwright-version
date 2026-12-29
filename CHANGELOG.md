@@ -1,3 +1,157 @@
+## [2.0.37](https://github.com/atos-actions/get-playwright-version/compare/v2.0.36...v2.0.37) (2026-12-27)
+
+### Dependencies and Other Build Updates
+
+* **deps:** bump the atos-actions group with 3 updates ([#185](https://github.com/atos-actions/get-playwright-version/issues/185)) ([19d0de8](https://github.com/atos-actions/get-playwright-version/commit/19d0de82b3af96910fb3ac843dd8eb75295aff25))
+
+## [2.0.36](https://github.com/atos-actions/get-playwright-version/compare/v2.0.35...v2.0.36) (2026-12-23)
+
+### Dependencies and Other Build Updates
+
+* **deps-dev:** bump @biomejs/biome from 2.6.10 to 2.6.11 ([#180](https://github.com/atos-actions/get-playwright-version/issues/180)) ([8a83872](https://github.com/atos-actions/get-playwright-version/commit/8a838728456724a2993add56f2ff433456e02c01))
+* **deps-dev:** bump @vercel/ncc from 0.45.0 to 0.45.1 ([#179](https://github.com/atos-actions/get-playwright-version/issues/179)) ([f150b77](https://github.com/atos-actions/get-playwright-version/commit/f150b7772c9f1bf5082c8c56cbf3603d5ac7a9cc))
+* **deps-dev:** bump lefthook from 2.3.2 to 2.3.3 ([#182](https://github.com/atos-actions/get-playwright-version/issues/182)) ([e02f5e9](https://github.com/atos-actions/get-playwright-version/commit/e02f5e908c0c1ddeaa7144dcd45eceae6744b31f))
+* **deps:** bump js-yaml from 5.6.0 to 5.6.1 ([#184](https://github.com/atos-actions/get-playwright-version/issues/184)) ([29be963](https://github.com/atos-actions/get-playwright-version/commit/29be96347114f98603c753e5514b041bc328f78a))
+
+## [2.0.35](https://github.com/atos-actions/get-playwright-version/compare/v2.0.34...v2.0.35) (2026-12-14)
+
+### Dependencies and Other Build Updates
+
+* **deps:** bump the atos-actions group with 3 updates ([#178](https://github.com/atos-actions/get-playwright-version/issues/178)) ([f90553b](https://github.com/atos-actions/get-playwright-version/commit/f90553bf4d3477f1071274510ec83774ba1970ef))
+
+## [2.0.34](https://github.com/atos-actions/get-playwright-version/compare/v2.0.33...v2.0.34) (2026-12-13)
+
+### Dependencies and Other Build Updates
+
+* **deps:** bump js-yaml from 5.5.1 to 5.6.0 ([#177](https://github.com/atos-actions/get-playwright-version/issues/177)) ([7bc3bc9](https://github.com/atos-actions/get-playwright-version/commit/7bc3bc90260f9b213dea456c224ed8d5f415ed80))
+
+## [2.0.33](https://github.com/atos-actions/get-playwright-version/compare/v2.0.32...v2.0.33) (2026-12-11)
+
+### Dependencies and Other Build Updates
+
+* **deps-dev:** bump lefthook from 2.3.1 to 2.3.2 ([#176](https://github.com/atos-actions/get-playwright-version/issues/176)) ([3c6f333](https://github.com/atos-actions/get-playwright-version/commit/3c6f33372ffc120ada1afba9b71fc4fead48a64b))
+* **deps:** bump semantic-release ([#175](https://github.com/atos-actions/get-playwright-version/issues/175)) ([38e33a1](https://github.com/atos-actions/get-playwright-version/commit/38e33a185614a5fdd250a73efa7df66df23e5169))
+
+## [2.0.32](https://github.com/atos-actions/get-playwright-version/compare/v2.0.31...v2.0.32) (2026-12-10)
+
+### Dependencies and Other Build Updates
+
+* **deps:** bump the atos-actions group with 3 updates ([#174](https://github.com/atos-actions/get-playwright-version/issues/174)) ([cb36e95](https://github.com/atos-actions/get-playwright-version/commit/cb36e9579d2e9a6e9d2027897885e89e635bfe40))
+
+## [2.0.31](https://github.com/atos-actions/get-playwright-version/compare/v2.0.30...v2.0.31) (2026-12-09)
+
+### Dependencies and Other Build Updates
+
+* **deps-dev:** bump lefthook from 2.2.4 to 2.3.1 ([#172](https://github.com/atos-actions/get-playwright-version/issues/172)) ([a249a3d](https://github.com/atos-actions/get-playwright-version/commit/a249a3d1839fccd900cab0d814613a44a60a2276))
+* **deps:** bump js-yaml from 5.5.0 to 5.5.1 ([#173](https://github.com/atos-actions/get-playwright-version/issues/173)) ([92c73e8](https://github.com/atos-actions/get-playwright-version/commit/92c73e80fb0f4570a49ebd7b6e7c8486e433cf2b))
+
+## [2.0.30](https://github.com/atos-actions/get-playwright-version/compare/v2.0.29...v2.0.30) (2026-12-07)
+
+### Dependencies and Other Build Updates
+
+* **deps-dev:** bump @biomejs/biome from 2.6.9 to 2.6.10 ([#171](https://github.com/atos-actions/get-playwright-version/issues/171)) ([58cac3d](https://github.com/atos-actions/get-playwright-version/commit/58cac3d84f020a7ac3c29d588dad649c620355de))
+* **deps:** bump actions/setup-node from 7.1.0 to 7.2.0 ([#170](https://github.com/atos-actions/get-playwright-version/issues/170)) ([1b17699](https://github.com/atos-actions/get-playwright-version/commit/1b176991e695056667c74ce25d0b42bd44c60e4d))
+* **deps:** bump the atos-actions group with 3 updates ([#169](https://github.com/atos-actions/get-playwright-version/issues/169)) ([bbfc5e5](https://github.com/atos-actions/get-playwright-version/commit/bbfc5e5080dfb4bb0cc6ec59cee0600cd4850bf8))
+
+## [2.0.29](https://github.com/atos-actions/get-playwright-version/compare/v2.0.28...v2.0.29) (2026-12-01)
+
+### Dependencies and Other Build Updates
+
+* **deps-dev:** bump lefthook from 2.2.3 to 2.2.4 ([#166](https://github.com/atos-actions/get-playwright-version/issues/166)) ([7868f59](https://github.com/atos-actions/get-playwright-version/commit/7868f59e581b1a4d59606f1b95024ac86a9fe829))
+* **deps-dev:** bump the commitlint group with 2 updates ([#167](https://github.com/atos-actions/get-playwright-version/issues/167)) ([56c4609](https://github.com/atos-actions/get-playwright-version/commit/56c460996a13a6231ee685062e6c8f5f21bf7723))
+* **deps:** bump cross-spawn from 7.0.6 to 7.1.2 ([#168](https://github.com/atos-actions/get-playwright-version/issues/168)) ([52cdbdd](https://github.com/atos-actions/get-playwright-version/commit/52cdbdd5c837abc26f051c2b21a3b26ece7328a8))
+
+## [2.0.28](https://github.com/atos-actions/get-playwright-version/compare/v2.0.27...v2.0.28) (2026-11-26)
+
+### Dependencies and Other Build Updates
+
+* **deps:** bump the atos-actions group with 3 updates ([#165](https://github.com/atos-actions/get-playwright-version/issues/165)) ([2910e55](https://github.com/atos-actions/get-playwright-version/commit/2910e55fa2d541096792271d28c9c4a018784271))
+
+## [2.0.27](https://github.com/atos-actions/get-playwright-version/compare/v2.0.26...v2.0.27) (2026-11-23)
+
+### Dependencies and Other Build Updates
+
+* **deps:** bump the atos-actions group with 3 updates ([#163](https://github.com/atos-actions/get-playwright-version/issues/163)) ([26e4c81](https://github.com/atos-actions/get-playwright-version/commit/26e4c8117b0aea9be5cfe01d954c14359883f639))
+
+## [2.0.26](https://github.com/atos-actions/get-playwright-version/compare/v2.0.25...v2.0.26) (2026-11-20)
+
+### Dependencies and Other Build Updates
+
+* **deps:** bump undici from 6.23.0 to 6.29.1 ([#162](https://github.com/atos-actions/get-playwright-version/issues/162)) ([f5a9b20](https://github.com/atos-actions/get-playwright-version/commit/f5a9b201b445b02f3951105ad4b17758805b6009))
+
+## [2.0.25](https://github.com/atos-actions/get-playwright-version/compare/v2.0.24...v2.0.25) (2026-11-20)
+
+### Dependencies and Other Build Updates
+
+* **deps:** bump semantic-release from 25.0.9 to 26.0.1 in the semantic-release group ([#161](https://github.com/atos-actions/get-playwright-version/issues/161)) ([ba9a010](https://github.com/atos-actions/get-playwright-version/commit/ba9a01084ed502a7bfd9e1841c599d0b854b604b))
+
+## [2.0.24](https://github.com/atos-actions/get-playwright-version/compare/v2.0.23...v2.0.24) (2026-11-19)
+
+### Dependencies and Other Build Updates
+
+* **deps-dev:** bump fast-uri from 3.1.8 to 3.1.9 ([#158](https://github.com/atos-actions/get-playwright-version/issues/158)) ([7469fc1](https://github.com/atos-actions/get-playwright-version/commit/7469fc1134e6f63a6821b3d5e022625f8868d784))
+* **deps-dev:** bump the commitlint group with 2 updates ([#157](https://github.com/atos-actions/get-playwright-version/issues/157)) ([25247ad](https://github.com/atos-actions/get-playwright-version/commit/25247ad82af69f9743ef998a7807d2886a35ec4a))
+* **deps:** bump the atos-actions group with 3 updates ([#160](https://github.com/atos-actions/get-playwright-version/issues/160)) ([4ff0bfa](https://github.com/atos-actions/get-playwright-version/commit/4ff0bfa6b2ad17105d2a2ecfd334ff9c7c97f6de))
+
+## [2.0.23](https://github.com/atos-actions/get-playwright-version/compare/v2.0.22...v2.0.23) (2026-10-19)
+
+### Dependencies and Other Build Updates
+
+* **deps:** bump js-yaml from 5.4.3 to 5.5.0 ([#156](https://github.com/atos-actions/get-playwright-version/issues/156)) ([dcc23cd](https://github.com/atos-actions/get-playwright-version/commit/dcc23cd16181c239a35ada1b5a5b7e685fc00dfd))
+
+## [2.0.22](https://github.com/atos-actions/get-playwright-version/compare/v2.0.21...v2.0.22) (2026-10-18)
+
+### Dependencies and Other Build Updates
+
+* **deps-dev:** bump prettier from 3.9.9 to 3.9.10 ([#154](https://github.com/atos-actions/get-playwright-version/issues/154)) ([0010aa5](https://github.com/atos-actions/get-playwright-version/commit/0010aa5eac8d1b292dfb27b4348532d6f7b4c846))
+* **deps:** bump the atos-actions group with 3 updates ([#155](https://github.com/atos-actions/get-playwright-version/issues/155)) ([43d88f6](https://github.com/atos-actions/get-playwright-version/commit/43d88f6c6653a79fe2520793e6fd774fc5f63ec2))
+
+## [2.0.21](https://github.com/atos-actions/get-playwright-version/compare/v2.0.20...v2.0.21) (2026-10-14)
+
+### Dependencies and Other Build Updates
+
+* **deps:** bump the atos-actions group with 3 updates ([#153](https://github.com/atos-actions/get-playwright-version/issues/153)) ([8bc001c](https://github.com/atos-actions/get-playwright-version/commit/8bc001c2f290c752ce6fc096f62a5f0948d69d14))
+
+## [2.0.20](https://github.com/atos-actions/get-playwright-version/compare/v2.0.19...v2.0.20) (2026-10-12)
+
+### Dependencies and Other Build Updates
+
+* **deps:** bump js-yaml from 5.4.2 to 5.4.3 ([#151](https://github.com/atos-actions/get-playwright-version/issues/151)) ([2f70886](https://github.com/atos-actions/get-playwright-version/commit/2f70886c7f0ba055a308b25fedb33eda11c6ad95))
+
+## [2.0.19](https://github.com/atos-actions/get-playwright-version/compare/v2.0.18...v2.0.19) (2026-10-11)
+
+### Dependencies and Other Build Updates
+
+* **deps:** bump handlebars from 4.7.9 to 4.7.10 ([#152](https://github.com/atos-actions/get-playwright-version/issues/152)) ([112dd9e](https://github.com/atos-actions/get-playwright-version/commit/112dd9e87266a1bdaa275cd0de96c250a220b052))
+
+## [2.0.18](https://github.com/atos-actions/get-playwright-version/compare/v2.0.17...v2.0.18) (2026-10-11)
+
+### Dependencies and Other Build Updates
+
+* **deps-dev:** bump prettier from 3.9.6 to 3.9.8 ([#146](https://github.com/atos-actions/get-playwright-version/issues/146)) ([d55b6e8](https://github.com/atos-actions/get-playwright-version/commit/d55b6e88d7acbb2795c1090d10ae169b6dcc6b2d))
+* **deps-dev:** bump prettier from 3.9.8 to 3.9.9 ([#149](https://github.com/atos-actions/get-playwright-version/issues/149)) ([1910708](https://github.com/atos-actions/get-playwright-version/commit/1910708a16472c9e77c7ac960f8e7b8817db2a59))
+* **deps-dev:** bump the commitlint group with 2 updates ([#147](https://github.com/atos-actions/get-playwright-version/issues/147)) ([4f960ea](https://github.com/atos-actions/get-playwright-version/commit/4f960ea5b328d05e348677cd299cae8d4c2745e5))
+* **deps:** bump actions/setup-node from 7.0.0 to 7.1.0 ([#150](https://github.com/atos-actions/get-playwright-version/issues/150)) ([e8125ec](https://github.com/atos-actions/get-playwright-version/commit/e8125ec26050417a33ce48e047b57f9ea63e55b9))
+
+## [2.0.17](https://github.com/atos-actions/get-playwright-version/compare/v2.0.16...v2.0.17) (2026-09-17)
+
+### Dependencies and Other Build Updates
+
+* **deps:** bump the atos-actions group with 3 updates ([#145](https://github.com/atos-actions/get-playwright-version/issues/145)) ([9613668](https://github.com/atos-actions/get-playwright-version/commit/96136682495f5526c349fbb612b4b846b2636c21))
+
+## [2.0.16](https://github.com/atos-actions/get-playwright-version/compare/v2.0.15...v2.0.16) (2026-09-13)
+
+### Dependencies and Other Build Updates
+
+* **deps-dev:** bump fast-uri from 3.1.5 to 3.1.7 ([#143](https://github.com/atos-actions/get-playwright-version/issues/143)) ([781d79c](https://github.com/atos-actions/get-playwright-version/commit/781d79c193b65626b8ebef87316e3176a6b59141))
+* **deps:** bump js-yaml from 4.2.0 to 4.3.2 ([#144](https://github.com/atos-actions/get-playwright-version/issues/144)) ([d8becd4](https://github.com/atos-actions/get-playwright-version/commit/d8becd4613677cf908da4d00a2d20b665f7b5f53))
+
+## [2.0.15](https://github.com/atos-actions/get-playwright-version/compare/v2.0.14...v2.0.15) (2026-08-30)
+
+### Dependencies and Other Build Updates
+
+* **deps:** bump js-yaml from 5.3.0 to 5.4.1 ([#142](https://github.com/atos-actions/get-playwright-version/issues/142)) ([e98f756](https://github.com/atos-actions/get-playwright-version/commit/e98f756c89dd942fa90ed203f3105c98c4c507d0))
+
 ## [2.0.14](https://github.com/atos-actions/get-playwright-version/compare/v2.0.13...v2.0.14) (2026-08-17)
 
 ### Dependencies and Other Build Updates

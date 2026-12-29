@@ -16,7 +16,7 @@
 	"bugs": "https://github.com/atos-actions/get-playwright-version/issues",
 	"license": "MIT",
 	"private": "true",
-	"version": "2.0.14",
+	"version": "2.0.37",
 	"engines": {
 		"node": ">= 20.0.0",
 		"npm": ">= 10.0.0"
@@ -26,35 +26,29 @@
 	],
 	"scripts": {
 		"build": "npx ncc build src/index.mjs -o dist --source-map --license licenses.txt",
-		"lint": "npm run lint:style",
-		"lint:fix": "npm run lint:style:fix",
-		"lint:style": "prettier --check --ignore-unknown .",
-		"lint:style:fix": "prettier --write --ignore-unknown .",
-		"git:pre-commit": "npx pretty-quick --staged && npm run build && git add dist",
-		"git:pre-push": "npm test",
-		"prepare": "husky",
+		"lint": "biome check --no-errors-on-unmatched --files-ignore-unknown=true",
+		"lint:fix": "biome check --no-errors-on-unmatched --files-ignore-unknown=true --write",
 		"release": "npx semantic-release",
 		"test": "echo 'No test script defined for this project'"
 	},
 	"devDependencies": {
-		"@commitlint/cli": "^21.2.2",
+		"@biomejs/biome": "^2.6.11",
+		"@commitlint/cli": "^21.3.0",
 		"@commitlint/config-conventional": "^21.0.2",
 		"@semantic-release/changelog": "^7.0.0",
 		"@semantic-release/git": "^11.0.1",
-		"@vercel/ncc": "^0.45.0",
-		"husky": "^9.1.7",
-		"prettier": "^3.9.6",
+		"@vercel/ncc": "^0.45.1",
+		"lefthook": "^2.3.3",
 		"semantic-release-major-tag": "^0.3.2"
 	},
 	"optionalDependencies": {
-		"pretty-quick": "^4.2.2",
-		"semantic-release": "^25.0.9"
-	},
-	"overrides": {
-		"conventional-changelog-conventionalcommits": ">= 8.0.0"
+		"semantic-release": "^26.0.2"
 	},
 	"dependencies": {
 		"@actions/core": "^3.0.1",
-		"js-yaml": "^5.3.0"
+		"js-yaml": "^5.6.1"
+	},
+	"allowScripts": {
+		"lefthook": true
 	}
 }

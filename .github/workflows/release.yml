@@ -21,11 +21,11 @@ concurrency:
 jobs:
   semantic-release:
     if: ${{ github.event.workflow_run.conclusion == 'success' }}
-    name: '▶️ actions'
+    name: "▶️ actions"
     permissions:
       contents: write
       packages: write
-    uses: atos-actions/actions/.github/workflows/release.yml@v3.2.19
+    uses: atos-actions/actions/.github/workflows/release.yml@76d672f2d327c79bc2bd03c7ebd9277c7ba799ac # v3.2.30
     secrets:
       RELEASE_APP_ID: ${{ secrets.RELEASE_APP_ID }}
       RELEASE_APP_PRIVATE_KEY: ${{ secrets.RELEASE_APP_PRIVATE_KEY }}
